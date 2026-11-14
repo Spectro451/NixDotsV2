@@ -16,6 +16,7 @@
     ./modules/config/thunar.nix
     ./modules/config/nh.nix
     ./modules/config/droidcam.nix
+    ./modules/config/roblox.nix
   ];
 
   nix.settings.experimental-features = [

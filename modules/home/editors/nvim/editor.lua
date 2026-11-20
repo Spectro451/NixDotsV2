@@ -5,6 +5,7 @@ return {
 	{ "rafamadriz/friendly-snippets", enabled = true },
 	{ "windwp/nvim-ts-autotag", enabled = true, opts = {} },
 	{ "folke/todo-comments.nvim", enabled = true },
+	{ "folke/trouble.nvim", lazy = false },
 	{ "folke/persistence.nvim", enabled = true },
 	{
 		"stevearc/conform.nvim",

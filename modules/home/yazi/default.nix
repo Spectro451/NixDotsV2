@@ -5,7 +5,7 @@
     enableZshIntegration = true;
     extraPackages = with pkgs; [
       ffmpegthumbnailer
-      poppler
+      poppler-utils
     ];
     settings = {
       mgr = {

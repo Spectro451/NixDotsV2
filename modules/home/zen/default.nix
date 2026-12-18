@@ -13,25 +13,21 @@
 
       pins = {
         "GitHub" = {
-          id = "2e8ed627-9fa9-4703-b9b2-befdb08aa12b";
           url = "https://github.com/";
           position = 101;
           isEssential = true;
         };
         "YouTube" = {
-          id = "584ac453-ac71-4bf8-8006-f4c66c25abf0";
           url = "https://www.youtube.com/";
           position = 102;
           isEssential = true;
         };
         "Crunchyroll" = {
-          id = "9dade3c3-a6e3-404a-a339-f45c207c1696";
           url = "https://www.crunchyroll.com/";
           position = 103;
           isEssential = true;
         };
         "AnimeAV1" = {
-          id = "3c4271f7-489c-4bd6-be61-ea111f0ded7d";
           url = "https://animeav1.com/";
           position = 104;
           isEssential = true;

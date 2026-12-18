@@ -1,8 +1,4 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+{pkgs, ...}: {
   imports = [./KiwiPC-hardware.nix];
   networking.hostName = "KiwiPC";
 
@@ -11,7 +7,6 @@
   services.xserver.videoDrivers = ["nvidia"];
 
   hardware.graphics.extraPackages = with pkgs; [
-    nvidia-vaapi-driver
     libva-utils
   ];
 
@@ -19,7 +14,6 @@
     modesetting.enable = true;
     open = true;
     nvidiaSettings = true;
-    branch = "stable";
   };
 
   environment.sessionVariables = {

@@ -1,9 +1,4 @@
-{
-  config,
-  pkgs,
-  inputs,
-  ...
-}: {
+{pkgs, ...}: {
   home.username = "kiwi";
   home.homeDirectory = "/home/kiwi";
   home.stateVersion = "26.05";

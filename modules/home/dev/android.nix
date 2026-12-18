@@ -1,11 +1,7 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+{pkgs, ...}: {
   home.packages = with pkgs; [
-    #android-studio
-    #flutter
-    #libglvnd
+    android-studio
+    flutter
+    libglvnd
   ];
 }

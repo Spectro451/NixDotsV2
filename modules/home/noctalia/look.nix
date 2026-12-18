@@ -2,7 +2,6 @@
   programs.noctalia.settings = {
     theme = {
       builtin = "Rosé Pine";
-      community_palette = "ADW";
       mode = "dark";
       source = "wallpaper";
       wallpaper_scheme = "faithful";
@@ -24,7 +23,6 @@
       };
       default.path = "${config.home.homeDirectory}/NixDotsV2/assets/Wallpapers/wallhaven_je9jop.jpg";
       last.path = "${config.home.homeDirectory}/NixDotsV2/assets/Wallpapers/wallhaven_je9jop.jpg";
-      monitors."DP-2".path = "${config.home.homeDirectory}/NixDotsV2/assets/Wallpapers/wallhaven_je9jop.jpg";
     };
   };
 }

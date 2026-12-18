@@ -1,12 +1,8 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+_: {
   imports = [
     ./general.nix
     ./dev.nix
     ./java.nix
-    ./android.nix
+    # ./android.nix
   ];
 }

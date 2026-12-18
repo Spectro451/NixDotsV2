@@ -1,4 +1,4 @@
-{...}: {
+_: {
   programs.noctalia.settings = {
     bar.widgets = {
       background_opacity = 0.93;

@@ -14,6 +14,7 @@ in {
   programs.lazyvim = {
     enable = true;
     pluginSource = "nixpkgs";
+    extras.coding.blink.enable = true;
     plugins = {
       colorscheme = colorschemePlugins;
       editor = editorPlugins;

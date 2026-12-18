@@ -74,10 +74,10 @@ in {
         repeating = true;
       })
 
-      (bindOpts "XF86AudioNext" (dsp.exec "playerctl next") {locked = true;})
-      (bindOpts "XF86AudioPause" (dsp.exec "playerctl play-pause") {locked = true;})
-      (bindOpts "XF86AudioPlay" (dsp.exec "playerctl play-pause") {locked = true;})
-      (bindOpts "XF86AudioPrev" (dsp.exec "playerctl previous") {locked = true;})
+      (bindOpts "XF86AudioNext" (dsp.exec "noctalia msg media next") {locked = true;})
+      (bindOpts "XF86AudioPause" (dsp.exec "noctalia msg media toggle") {locked = true;})
+      (bindOpts "XF86AudioPlay" (dsp.exec "noctalia msg media toggle") {locked = true;})
+      (bindOpts "XF86AudioPrev" (dsp.exec "noctalia msg media previous") {locked = true;})
     ]
     ++ workspaceBinds;
 }

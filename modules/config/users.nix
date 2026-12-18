@@ -1,8 +1,4 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+{pkgs, ...}: {
   users.users.kiwi = {
     isNormalUser = true;
     shell = pkgs.zsh;

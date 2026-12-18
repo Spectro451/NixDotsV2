@@ -11,7 +11,6 @@
     ./panels.nix
     ./plugins.nix
     ./services.nix
-    ./user-templates.nix
   ];
 
   programs.noctalia = {
@@ -19,7 +18,6 @@
     package = inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default;
     systemd.enable = true;
     settings.shell = {
-      app_icon_color = "hover";
       avatar_path = "${config.home.homeDirectory}/NixDotsV2/assets/tetoMaid.jpg";
       clipboard_confirm_clear_history = false;
       clipboard_history_max_entries = 50;

@@ -1,6 +1,4 @@
-{ ... }:
-
-let
+_: let
   #colores bonitos
   greenDark = "3f6d4e";
   greenBright = "8bd450";
@@ -31,8 +29,7 @@ let
       + "{##${purpleLight}}  {##${purpleDark}}  {##${greenBright}}  {##${greenDark}}  {##${darkBg}}  "
       + "{##${purpleDark}} ";
   };
-in
-{
+in {
   programs.fastfetch = {
     enable = true;
     settings = {
@@ -50,7 +47,7 @@ in
       };
       display = {
         separator = " -> ";
-        constants = [ "──────────────────────────────" ];
+        constants = ["──────────────────────────────"];
       };
       modules = [
         header

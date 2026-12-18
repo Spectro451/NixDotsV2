@@ -1,4 +1,4 @@
-{...}: {
+_: {
   wayland.windowManager.hyprland.settings.config.input = {
     kb_layout = "latam";
     numlock_by_default = true;

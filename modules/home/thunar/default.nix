@@ -1,4 +1,4 @@
-{pkgs, ...}: {
+_: {
   xfconf.settings = {
     thunar = {
       "last-view" = "ThunarIconView";

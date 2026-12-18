@@ -1,19 +1,7 @@
-{...}: {
+_: {
   wayland.windowManager.hyprland.settings.window_rule = [
     {
-      match = {title = ".*YouTube.*";};
-      opacity = "1.0 override 0.85 override 1 override";
-    }
-    {
-      match = {title = ".*Crunchyroll.*";};
-      opacity = "1.0 override 0.85 override 1 override";
-    }
-    {
-      match = {title = ".*Netflix.*";};
-      opacity = "1.0 override 0.85 override 1 override";
-    }
-    {
-      match = {title = ".*Max.*";};
+      match = {title = ".*(YouTube|Crunchyroll|Netflix|Max).*";};
       opacity = "1.0 override 0.85 override 1 override";
     }
     {

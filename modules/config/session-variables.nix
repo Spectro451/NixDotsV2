@@ -1,8 +1,4 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+_: {
   environment.sessionVariables = {
     EDITOR = "nvim";
     VISUAL = "nvim";
@@ -10,15 +6,8 @@
     QT_QPA_PLATFORM = "wayland";
   };
 
-  xdg.portal = {
-    enable = true;
-    extraPortals = [
-      pkgs.xdg-desktop-portal-gtk
-      pkgs.xdg-desktop-portal-hyprland
-    ];
-    config = {
-      common.default = "*";
-      hyprland.default = [ "hyprland" "gtk" ];
-    };
+  xdg.portal.config = {
+    common.default = "*";
+    hyprland.default = ["hyprland" "gtk"];
   };
 }

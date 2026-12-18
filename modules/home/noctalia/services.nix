@@ -1,4 +1,4 @@
-{...}: {
+_: {
   programs.noctalia.settings = {
     brightness.sync_all_monitors = true;
 

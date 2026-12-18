@@ -1,11 +1,5 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+{pkgs, ...}: {
   environment.systemPackages = with pkgs; [
-    nano
-    curl
     git
     unzip
     p7zip

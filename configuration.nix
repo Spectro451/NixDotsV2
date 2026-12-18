@@ -1,8 +1,4 @@
-{
-  config,
-  pkgs,
-  ...
-}: {
+_: {
   imports = [
     ./modules/config/boot.nix
     ./modules/config/locale.nix

@@ -73,7 +73,6 @@ in {
 
   services.displayManager.sddm = {
     enable = true;
-    package = pkgs.kdePackages.sddm;
     wayland = {
       enable = true;
       compositor = "kwin";
@@ -82,8 +81,6 @@ in {
     autoNumlock = true;
     extraPackages = with pkgs.kdePackages; [
       qt5compat
-      qtdeclarative
-      qtmultimedia
       qtsvg
     ];
     settings.Theme = {

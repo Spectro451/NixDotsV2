@@ -29,7 +29,7 @@
       "[nix]"."editor.formatOnSave" = true;
       "[javascript]"."editor.defaultFormatter" = "esbenp.prettier-vscode";
       "[typescript]"."editor.defaultFormatter" = "esbenp.prettier-vscode";
-      "nix.formatterPath" = "nixfmt";
+      "nix.formatterPath" = "alejandra";
     };
   };
 }

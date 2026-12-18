@@ -7,6 +7,4 @@
     enable = true;
     flake = "${config.users.users.kiwi.home}/NixDotsV2";
   };
-
-  nix.optimise.automatic = false;
 }

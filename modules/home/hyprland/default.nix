@@ -1,6 +1,4 @@
-{lib, ...}: let
-  lua = lib.generators.mkLuaInline;
-in {
+_: {
   imports = [
     ./look.nix
     ./input.nix
@@ -25,11 +23,6 @@ in {
           position = "auto";
           scale = "1";
         }
-      ];
-
-      env = [
-        {_args = ["xcursor_size" "20"];}
-        {_args = ["hyprcursor_size" "20"];}
       ];
 
       layer_rule = [

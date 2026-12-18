@@ -400,7 +400,6 @@
 
       Connections {
           target: sddm
-          onLoginSucceeded: {}
           onLoginFailed: {
               failed = true
               resetError.running ? resetError.stop() && resetError.start() : resetError.start()

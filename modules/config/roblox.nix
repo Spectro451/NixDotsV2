@@ -1,11 +1,7 @@
 {pkgs, ...}: {
   services.flatpak.enable = true;
 
-  xdg.portal = {
-    enable = true;
-    xdgOpenUsePortal = true;
-    extraPortals = [pkgs.xdg-desktop-portal-gtk];
-  };
+  xdg.portal.xdgOpenUsePortal = true;
 
   systemd.services.flatpak-sober-install = {
     description = "Install Sober (Roblox) from Flathub";

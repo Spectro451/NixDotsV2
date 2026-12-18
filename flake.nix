@@ -28,13 +28,12 @@
     };
   };
   outputs = inputs @ {
-    self,
     nixpkgs,
     home-manager,
     ...
   }: let
     system = "x86_64-linux";
-    kasaneCursorOverlay = final: prev: {
+    kasaneCursorOverlay = _: prev: {
       kasane-teto-cursors = prev.runCommand "kasane-teto-cursor" {} ''
         mkdir -p $out/share/icons
         ln -s ${./assets/cursors/kasane-teto-cursors} $out/share/icons/kasane-teto-cursors

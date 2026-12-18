@@ -30,7 +30,6 @@ in {
       };
       animations.enabled = true;
       dwindle.preserve_split = true;
-      master.new_status = "master";
       misc = {
         force_default_wallpaper = 0;
         disable_hyprland_logo = true;
@@ -46,15 +45,6 @@ in {
           {
             type = "bezier";
             points = lua "{ {0.23,1},{0.32,1} }";
-          }
-        ];
-      }
-      {
-        _args = [
-          "easeinoutcubic"
-          {
-            type = "bezier";
-            points = lua "{ {0.65,0.05},{0.36,1} }";
           }
         ];
       }

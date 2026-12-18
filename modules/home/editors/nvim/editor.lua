@@ -1,9 +1,7 @@
 return {
 	{ "folke/tokyonight.nvim", enabled = false },
 	{ "catppuccin/nvim", enabled = false },
-	{ "saghen/blink.cmp", enabled = true },
-	{ "rafamadriz/friendly-snippets", enabled = true },
-	{ "windwp/nvim-ts-autotag", enabled = true, opts = {} },
+	{ "windwp/nvim-ts-autotag", enabled = true },
 	{ "folke/todo-comments.nvim", enabled = true },
 	{ "folke/trouble.nvim", lazy = false },
 	{ "folke/persistence.nvim", enabled = true },

@@ -9,8 +9,6 @@
 
       property int p: config.ScreenPadding
       property string a: config.FormPosition
-      property alias systemButtonVisibility: systemButtons.visible
-      property alias clockVisibility: clock.visible
 
       Clock {
           id: clock

@@ -1,4 +1,4 @@
-{...}: {
+_: {
   imports = [./KiwiNote-hardware.nix];
   networking.hostName = "KiwiNote";
   hardware.bluetooth.enable = true;
